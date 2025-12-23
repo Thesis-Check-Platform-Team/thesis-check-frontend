@@ -1,0 +1,84 @@
+/* === GLOBAL RESET – KENAR BOŞLUKLARI TAMAMEN KALDIRIR === */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+/* Eğer App wrapper varsa */
+.App {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* === GLOBAL MOBILE FIX (all pages) === */
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+* { box-sizing: border-box; }
+
+/* Yatay taşmayı kes */
+body { overflow-x: hidden; }
+
+/* Görseller ve içerikler taşmasın */
+img, video, canvas, svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Mobilde text/input/button taşmalarını önle */
+button, input, select, textarea {
+  max-width: 100%;
+}
+
+/* Eğer bir yerde maxWidth'li container yüzünden ortada ince kolon oluşuyorsa:
+   Mobilde full genişliğe zorla */
+@media (max-width: 768px) {
+  .container, .page, .wrapper, .content, .main {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #021434;
+}
+
+/* ===== Navbar Mobile Fix ===== */
+@media (max-width: 700px) {
+  /* Navbar iç padding azalt */
+  .tc-nav-inner {
+    padding: 10px 12px !important;
+    grid-template-columns: auto 1fr auto !important;
+  }
+
+  /* Ortadaki linkleri gizle (Home/About/Contact) */
+  .tc-nav-inner .navCenter {
+    display: none !important;
+  }
+
+  /* Markayı ortala */
+  .brandWrap {
+    justify-self: center !important;
+  }
+
+  /* Sağ taraftaki email çok uzunsa taşmasın */
+  .tc-nav-inner span[title] {
+    max-width: 120px !important;
+  }
+}
